@@ -1,0 +1,45 @@
+docs/
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+*.tsbuildinfo
+
+# Spring
+application-local.yml
+application-local.yaml
+
+# Docker
+docker-data/
+
+# Temporary files
+tmp/
+temp/
